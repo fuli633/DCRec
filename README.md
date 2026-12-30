@@ -134,7 +134,9 @@ python generate_plots.py    # 生成 report_assets/fig0_*.png ~ fig5_*.png
 
 ---
 
-## 6. 参考论文
+## 6. 参考文献
 
-- **DCRec**: Yuhao Yang, Chao Huang, Lianghao Xia, Chunzhen Huang, Da Luo, Kangyi Lin. *Debiased Contrastive Learning for Sequential Recommendation*. Proceedings of the ACM Web Conference 2023 (WWW '23).
-- **ReChorus**: 王晨阳, 张敏, 马为之, 刘奕群, 马少平. *ReChorus：综合高效易扩展的轻量级推荐算法框架*. 软件学报, 2022, 33(4): 1270–1286.
+[1] Yang Y, Huang C, Xia L, et al. Debiased Contrastive Learning for Sequential Recommendation[C]//Proceedings of the ACM Web Conference 2023 (WWW '23). 2023: 1063–1073.  
+[2] 王晨阳, 任一, 马为之, 张敏, 刘奕群, 马少平. ReChorus：综合高效易扩展的轻量级推荐算法框架[J]. 软件学报, 2022, 33(4): 1430–1438.  
+[3] Kang W C, McAuley J. Self-Attentive Sequential Recommendation[C]//2018 IEEE International Conference on Data Mining (ICDM). IEEE, 2018: 197–206.  
+[4] Qiu R, Huang Z, Yin H, et al. Contrastive Learning for Representation Degeneration Problem in Sequential Recommendation[C]//Proceedings of the Fifteenth ACM International Conference on Web Search and Data Mining (WSDM '22). 2022: 813–823.
